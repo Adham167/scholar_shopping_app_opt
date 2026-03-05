@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692886911805",
+    "project_id": "scalar-shopping-app-opt",
+    "storage_bucket": "scalar-shopping-app-opt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692886911805:android:af837d1704f1ba9cb76354",
+        "android_client_info": {
+          "package_name": "com.example.scholar_shopping_app_opt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNDGJGNoZOCEkJ_7d8Z8zYNNQqEeHMBQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
